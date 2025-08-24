@@ -29,8 +29,8 @@ Frontend (React) ←→ Backend (FastAPI) ←→ Crust Data API
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/Viren-55/crust-c.git
-cd crust-c
+git clone https://github.com/Viren-55/poc-outreach-workflow.git
+cd poc-outreach-workflow
 ```
 
 ### 2. Environment Setup
@@ -128,7 +128,7 @@ Frontend will start at: **http://localhost:3000**
 ## 📁 Project Structure
 
 ```
-crust-c/
+poc-outreach-workflow/
 ├── README.md                          # This file
 ├── start_servers.sh                   # Automated startup script
 ├── .env                               # Environment variables
